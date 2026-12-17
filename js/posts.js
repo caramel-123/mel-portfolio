@@ -8,12 +8,38 @@
  * date:    e.g. 'Oct 2026'
  * excerpt: one or two sentences shown on the card
  * url:     link to the post (blog and linkedin types)
- * images:  optional photos shown at the top of the card, 1 to 3 paths under images/posts/ (2 or 3 become a collage)
+ * images:  optional photos shown at the top of the card, paths under images/posts/ (2 or 3 become a collage;
+ *          the card shows the first 3 with a "+N" badge, and the photo viewer flips through all of them)
  * image:   a single photo (same as images with one entry)
  * body:    paragraphs for on-site posts (type 'post')
  * sample:  true marks a placeholder; delete the flag (and fill in the real text) when you replace it
  */
 window.COMMUNITY_POSTS = [
+  {
+    "type": "post",
+    "title": "I pitched at the Google office in Singapore",
+    "date": "Dec 2026",
+    "excerpt": "On day 2 of the Young Founder Summit 2026 we visited Google Singapore, learned how to go from startup idea to live prototype with Gemini, and I pitched a project I built in just 15 minutes.",
+    "images": [
+      "images/posts/google-sg-1.jpg",
+      "images/posts/google-sg-2.jpg",
+      "images/posts/google-sg-3.jpg",
+      "images/posts/google-sg-4.jpg",
+      "images/posts/google-sg-5.jpg",
+      "images/posts/google-sg-6.jpg"
+    ],
+    "body": [
+      "On the 2nd day of the Young Founder Summit 2026, we were scheduled to visit the Google office. Before we went, I was really excited, since I had never been inside a Google office, not even back in the Philippines. To prepare, I refreshed myself on the tools, especially the AI ones, and set up my Google student plan to get the free tiers.",
+      "During the actual visit, I was amazed by how big the office was: so many stairs, sofas, tables and pantries that it almost felt like a small city. I even saw a restaurant, a coffee shop and lots of other spots where you could work seamlessly.",
+      "Then came the talk. Zhihao Sun, a Forward Deployed Engineer from Google Cloud, walked us from startup idea to live prototype with Gemini: how to research smarter, prototype faster, and build like a founder in 30 minutes.",
+      "What I learned is that using Gemini for marketing really works. I used to think it was just a simple task that had been around for a long time, and that it wouldn't be that useful today since companies already have more advanced ways to think and research. That's why I think it's good to visit different offices: you get to pick up the approaches companies actually use in their workflows.",
+      "After the talk, they taught us how to turn an idea into a real startup output. They demoed how to use Gemini and how to claim the student pack for those who hadn't yet. They asked Gemini for marketing plans and mockups, like how the branding of a store should look once it's established, and even built the website for the product.",
+      "With that lesson, I got to build and pitch my own idea. I used Gemini for my marketing plan and mockup, tried it for my website too, and finished everything in just 15 minutes. That's the cool thing about how fast technology is evolving now.",
+      "When I finished, I pitched it and was able to clearly explain how my project works and what problem it really solves. Thankfully, everyone praised my project, and I'm really happy that I built a solution for a specific problem.",
+      "Overall, the experience was unimaginable. Going from events in BGC to pitching inside an actual Google office in Singapore is something I never expected. I thought it would take 10 years before I could go overseas and pitch like a pro.",
+      "My biggest takeaways: First, always explore outside your boundaries and don't stick only to what you're used to, like me, who mostly uses Claude and didn't really want to try other AI tools. Second, building a startup isn't only about the solution you provide; you must also focus on the problem you're trying to solve. Love the problem, not the solution. Lastly, marketing is a big part of a startup, so be confident in selling your product and yourself."
+    ]
+  },
   {
     "type": "linkedin",
     "title": "Resource speaker at PNU's ICT Research & Product Development class",

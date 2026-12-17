@@ -875,9 +875,11 @@
       openLightbox(list, at < 0 ? 0 : at, item);
     });
 
-    // makes each photo of a collage clickable
+    // makes each photo of a collage clickable; the viewer flips through every photo of the post,
+    // and a "+N" badge shows when the post has more photos than the collage holds
     function wirePhotos(thumb, pics) {
-      Array.prototype.forEach.call(thumb.querySelectorAll('img'), function (img, n) {
+      var imgs = thumb.querySelectorAll('img');
+      Array.prototype.forEach.call(imgs, function (img, n) {
         img.classList.add('photo-click');
         img.tabIndex = 0;
         img.setAttribute('role', 'button');
@@ -887,6 +889,14 @@
           if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); openLightbox(pics, n, img); }
         });
       });
+      var extra = pics.length - imgs.length;
+      if (extra > 0) {
+        var more = el('button', 'post-thumb-more', '+' + extra);
+        more.type = 'button';
+        more.setAttribute('aria-label', 'View all ' + pics.length + ' photos');
+        more.addEventListener('click', function (e) { e.stopPropagation(); openLightbox(pics, imgs.length, more); });
+        thumb.appendChild(more);
+      }
     }
 
     // ---- tap a card to read the full caption ----
@@ -908,7 +918,7 @@
           img.src = src; img.alt = '';
           thumb.appendChild(img);
         });
-        wirePhotos(thumb, pics);
+        wirePhotos(thumb, photos(p));
         modalBody.appendChild(thumb);
       }
       var inner = el('div', 'post-modal-text');
@@ -970,7 +980,7 @@
           img.loading = 'lazy';
           thumb.appendChild(img);
         });
-        wirePhotos(thumb, pics);
+        wirePhotos(thumb, photos(p));
         a.appendChild(thumb);
       }
 
