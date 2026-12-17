@@ -21,10 +21,10 @@ window.COMMUNITY_POSTS = [
     "date": "Dec 2026",
     "excerpt": "How our Young Founders Summit 2026 team went from a finance idea, to renting, to video editing, to food, and finally to ShowMe, a navigation companion that helps parents keep up with technology.",
     "images": [
+      "images/posts/showme-4.jpg",
       "images/posts/showme-1.jpg",
       "images/posts/showme-2.jpg",
       "images/posts/showme-3.jpg",
-      "images/posts/showme-4.jpg",
       "images/posts/showme-5.jpg",
       "images/posts/showme-6.jpg",
       "images/posts/showme-7.jpg"
